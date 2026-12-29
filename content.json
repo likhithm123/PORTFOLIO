@@ -205,7 +205,7 @@
   },
   "energy": {
     "title": "Hybrid\nenergy\nharvesting",
-    "role": "Patent application no. 20264102974",
+    "role": "Patent application no. 202641029740",
     "paragraphs": [
       "A hybrid mechanical and acoustic energy harvesting system with predictive energy management. It is RNN-driven and harvests energy from mechanical (PZT-5 piezoelectric) and acoustic sources, with ML-based intelligent routing between them."
     ],
