@@ -1,0 +1,901 @@
+# Forms for https://app.pagescms.org. They edit content.json; files go to uploads/.
+media:
+  - name: "images"
+    label: "Images"
+    input: "uploads"
+    output: "/uploads"
+    extensions: ["jpg", "jpeg", "png", "webp"]
+    rename: "safe"
+    maxsize: "5MB"
+  - name: "documents"
+    label: "Documents"
+    input: "uploads"
+    output: "/uploads"
+    extensions: ["pdf"]
+    rename: "safe"
+    maxsize: "10MB"
+content:
+  - name: "portfolio"
+    label: "Portfolio"
+    type: "file"
+    path: "content.json"
+    format: "json"
+    fields:
+      - name: "files"
+        label: "Photo and resume"
+        type: "object"
+        fields:
+          - name: "photo"
+            label: "Your photo"
+            type: "image"
+            options:
+              media: "images"
+            description: "Portrait photos work best. It is cropped to 4:5."
+          - name: "resume"
+            label: "Resume PDF"
+            type: "file"
+            options:
+              media: "documents"
+              extensions: ["pdf"]
+      - name: "home"
+        label: "Home"
+        type: "object"
+        fields:
+          - name: "intro"
+            label: "Intro"
+            type: "text"
+      - name: "about"
+        label: "About"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "cgpa"
+            label: "CGPA in the animation"
+            type: "string"
+            description: "Also update it under Education."
+          - name: "education"
+            label: "Education"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name}"
+            fields:
+              - name: "name"
+                label: "School"
+                type: "string"
+                required: true
+              - name: "details"
+                label: "Details"
+                type: "text"
+          - name: "languages"
+            label: "Languages"
+            type: "string"
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 3, one per shape, in order."
+      - name: "council"
+        label: "Student Council"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Events"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 2, one per shape, in order."
+      - name: "yantra"
+        label: "Yantra"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 2, one per shape, in order."
+      - name: "ieee"
+        label: "IEEE ITS"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 1, one per shape, in order."
+      - name: "bridge"
+        label: "Placements and representative"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 1, one per shape, in order."
+      - name: "copter"
+        label: "Copter Code"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 1, one per shape, in order."
+      - name: "agrilyt"
+        label: "Agrilyt AI"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 2, one per shape, in order."
+      - name: "signature"
+        label: "Signature verification"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 3, one per shape, in order."
+      - name: "energy"
+        label: "Energy harvesting patent"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 3, one per shape, in order."
+      - name: "rust"
+        label: "Rust bookstore"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 1, one per shape, in order."
+      - name: "github"
+        label: "More on GitHub"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Projects"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "link"
+                label: "Link"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 1, one per shape, in order."
+      - name: "certified"
+        label: "Certificates and courses"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Certificates and courses"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Certificate image"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 1, one per shape, in order."
+      - name: "skills"
+        label: "Skills"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "skills"
+            label: "Skills"
+            type: "string"
+            list: true
+      - name: "contact"
+        label: "Contact"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "text"
+            label: "Text"
+            type: "text"
+          - name: "email"
+            label: "Email"
+            type: "string"
+          - name: "linkedin"
+            label: "LinkedIn link"
+            type: "string"
+          - name: "github"
+            label: "GitHub link"
+            type: "string"

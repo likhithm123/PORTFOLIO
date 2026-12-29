@@ -1,0 +1,412 @@
+{
+  "files": {
+    "photo": "/uploads/photo.jpg",
+    "resume": "/uploads/Likhith-Medarametla-Resume.pdf"
+  },
+  "home": {
+    "intro": "CS & Cybersecurity student at VIT Vellore. Building full-stack platforms, ML systems, memory-safe software, and explainable AI, one commit at a time."
+  },
+  "about": {
+    "title": "About me",
+    "paragraphs": [
+      "I'm a third-year **B.Tech Computer Science (Cybersecurity)** student at Vellore Institute of Technology, consistently ranked in the **top 5%** of my department. I work across full-stack development, machine learning, systems programming in Rust and explainable AI.",
+      "I've filed a **patent** for an ML-driven energy harvesting system, been a **VIT Central Hack 2026 finalist**, and shipped research with measurable improvements over state-of-the-art baselines."
+    ],
+    "cgpa": "9.63",
+    "education": [
+      {
+        "name": "Vellore Institute of Technology",
+        "details": "B.Tech, CSE (Cybersecurity)\n2024 to 2028, CGPA 9.63/10"
+      },
+      {
+        "name": "Sri Chaitanya Junior College",
+        "details": "Physics, Chemistry, Mathematics\n2022 to 2024, 93.3%"
+      }
+    ],
+    "languages": "I speak Telugu, English, Hindi and Tamil, and a little German.",
+    "captions": [
+      "Hello, that is me",
+      "My CGPA, out of 10",
+      "The thread through all of it: security"
+    ]
+  },
+  "council": {
+    "title": "Student\nCouncil",
+    "role": "Member Secretary, September 2026 to present",
+    "paragraphs": [],
+    "items": [
+      {
+        "title": "Yantra",
+        "subtitle": "Organized the tech event and built its website",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Central Hack",
+        "subtitle": "VIT's most prestigious hackathon",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Pongal",
+        "subtitle": "Managed the games and culturals",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Farewell",
+        "subtitle": "Organized the send-off for our seniors",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Primavera",
+        "subtitle": "Organized the culturals that welcome the freshers",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      }
+    ],
+    "tags": [],
+    "buttons": [],
+    "captions": [
+      "Pongal on campus",
+      "Primavera, for the freshers"
+    ]
+  },
+  "yantra": {
+    "title": "Yantra",
+    "role": "Tech event. I helped organize it, and built and manage its website.",
+    "paragraphs": [
+      "Yantra is a week of hackathons, workshops and tech events at VIT Vellore. Participants make one account, register solo or as a team, submit each round, see their scores and download certificates.",
+      "Organisers run everything from an admin panel: events, judging, bulk email and certificate checks."
+    ],
+    "items": [],
+    "tags": [
+      "Go",
+      "React",
+      "Cloudflare D1"
+    ],
+    "buttons": [
+      {
+        "label": "Visit Yantra",
+        "url": "https://yantra27.sujikadosa.cv"
+      },
+      {
+        "label": "See the code",
+        "url": "https://github.com/likhithm123/hackathonwebsite"
+      }
+    ],
+    "captions": [
+      "Fest week, VIT Vellore",
+      "Three, two, one"
+    ]
+  },
+  "ieee": {
+    "title": "IEEE ITS",
+    "role": "IEEE Information Theory Society, VIT Vellore. Member since 2025, Core Member since February 2026.",
+    "paragraphs": [],
+    "items": [
+      {
+        "title": "Chapter website",
+        "subtitle": "Developed the society's site",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "ic-ETITE'28",
+        "subtitle": "Built the website and portal for the international conference",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Alumni talk and mental health stall",
+        "subtitle": "Conducted the talk and organized the stall",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Social media",
+        "subtitle": "Maintained the chapter's accounts",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      }
+    ],
+    "tags": [],
+    "buttons": [
+      {
+        "label": "Visit IEEE ITS",
+        "url": "https://ieee-its-vit.vercel.app/"
+      },
+      {
+        "label": "Conference code",
+        "url": "https://github.com/likhithm123/website"
+      }
+    ],
+    "captions": [
+      "An international conference, one website"
+    ]
+  },
+  "bridge": {
+    "title": "The bridge",
+    "role": "",
+    "paragraphs": [],
+    "items": [
+      {
+        "title": "Placement Coordinator",
+        "subtitle": "July 2026 to present",
+        "text": "I manage placements for the 2027 and 2028 batches, working as the bridge between students and company HR teams.",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Program Representative",
+        "subtitle": "July to September 2026",
+        "text": "I spoke up for the 2024 cybersecurity batch, highlighting the issues its students were facing.",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      }
+    ],
+    "tags": [],
+    "buttons": [],
+    "captions": [
+      "Students on one side, HR on the other"
+    ]
+  },
+  "copter": {
+    "title": "Copter Code",
+    "role": "Full Stack Intern, June to July 2026. IIT Madras Research Park, hybrid.",
+    "paragraphs": [
+      "Architected scalable backend infrastructure for Murgdur, a high-traffic luxury fashion e-commerce platform, designing RESTful APIs for catalog, inventory, and order processing.",
+      "Optimized database queries and indexing for a **40%+ reduction in response times**, and built responsive React.js components with real-time inventory and payment gateway integration."
+    ],
+    "items": [],
+    "tags": [
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Redis",
+      "React.js",
+      "Docker",
+      "AWS"
+    ],
+    "buttons": [],
+    "captions": [
+      "Murgdur sells luxury fashion"
+    ]
+  },
+  "agrilyt": {
+    "title": "Agrilyt AI",
+    "role": "Price forecasting, 2026. VIT Central Hack finalist.",
+    "paragraphs": [
+      "A novel LSTM and ARIMA ensemble that forecasts commodity prices 7 to 30 days ahead, with a **15 to 20% RMSE improvement** over baselines.",
+      "It combines blockchain-verified market data with weather and crop statistics, and explains itself through a SHAP dashboard with early warnings for agricultural agencies."
+    ],
+    "items": [],
+    "tags": [
+      "Python",
+      "TensorFlow",
+      "Hyperledger Fabric",
+      "React.js",
+      "SHAP"
+    ],
+    "buttons": [],
+    "captions": [
+      "The commodity",
+      "Two models, woven into one forecast"
+    ]
+  },
+  "signature": {
+    "title": "Forensic\nsignature\nverification",
+    "role": "Deep learning research, 2025",
+    "paragraphs": [
+      "Investigated transfer learning for signature forgery detection under limited data constraints. Fine-tuned MobileNetV2 to produce 1280-D embeddings with cosine similarity classification at a 0.8 threshold.",
+      "Built the full pipeline from preprocessing to verification, and benchmarked CPU against GPU in Google Colab."
+    ],
+    "items": [],
+    "tags": [
+      "MobileNetV2",
+      "OpenCV",
+      "Transfer Learning"
+    ],
+    "buttons": [
+      {
+        "label": "See the code",
+        "url": "https://github.com/likhithm123/Deep-Learning-Based-Signature-Verification-"
+      }
+    ],
+    "captions": [
+      "A signature",
+      "The same signature, forged",
+      "What the model sees: 1,280 numbers"
+    ]
+  },
+  "energy": {
+    "title": "Hybrid\nenergy\nharvesting",
+    "role": "Patent application no. 202641029740",
+    "paragraphs": [
+      "A hybrid mechanical and acoustic energy harvesting system with predictive energy management. It is RNN-driven and harvests energy from mechanical (PZT-5 piezoelectric) and acoustic sources, with ML-based intelligent routing between them."
+    ],
+    "items": [],
+    "tags": [
+      "RNN",
+      "IoT",
+      "Signal Processing"
+    ],
+    "buttons": [],
+    "captions": [
+      "Sand on a vibrating plate",
+      "Raise the pitch",
+      "And again"
+    ]
+  },
+  "rust": {
+    "title": "Memory-safe\nconcurrent\nsystems",
+    "role": "",
+    "paragraphs": [
+      "A production-grade bookstore with an async runtime in Rust, demonstrating compile-time memory safety and concurrent request handling via ownership and the borrow checker."
+    ],
+    "items": [],
+    "tags": [
+      "Rust",
+      "Diesel ORM",
+      "PostgreSQL",
+      "Async"
+    ],
+    "buttons": [
+      {
+        "label": "See the code",
+        "url": "https://github.com/likhithm123/rust-book-managment"
+      }
+    ],
+    "captions": [
+      "Concurrent, and nothing collides"
+    ]
+  },
+  "github": {
+    "title": "More on GitHub",
+    "role": "",
+    "paragraphs": [],
+    "items": [
+      {
+        "title": "OSentinel",
+        "subtitle": "Host intrusion detection with a two-stage ML pipeline and a live security dashboard",
+        "link": "https://github.com/likhithm123/OS-SENTINAL-"
+      },
+      {
+        "title": "Hybrid network intrusion detection",
+        "subtitle": "2026. Seven signature rules and two ML models score live traffic, then throttle attacks",
+        "link": "https://github.com/likhithm123/CN-PROJECT"
+      },
+      {
+        "title": "NetPilot AI",
+        "subtitle": "Describe a network in plain English, get a simulated topology that heals itself",
+        "link": "https://github.com/likhithm123/cisco-ai"
+      },
+      {
+        "title": "Findit",
+        "subtitle": "Search images and text by meaning, with a vector database",
+        "link": "https://github.com/likhithm123/FINDIT"
+      },
+      {
+        "title": "VIT shuttle tracker",
+        "subtitle": "Campus shuttle tracking on a live map, with Supabase",
+        "link": "https://github.com/likhithm123/VIT-SHUTTLE-TRACK"
+      },
+      {
+        "title": "Adaptive simulated annealing",
+        "subtitle": "A real-time lab for the travelling salesperson problem",
+        "link": "https://github.com/likhithm123/SIMULATED-ANNEALING"
+      }
+    ],
+    "tags": [],
+    "buttons": [
+      {
+        "label": "All repositories",
+        "url": "https://github.com/likhithm123?tab=repositories"
+      }
+    ],
+    "captions": [
+      "Branch, commit, merge"
+    ]
+  },
+  "certified": {
+    "title": "Certified\nand trained",
+    "role": "",
+    "paragraphs": [],
+    "items": [
+      {
+        "title": "Microsoft Certified: Azure Administrator Associate",
+        "subtitle": "Earned August 21, 2026. Valid to August 22, 2027.",
+        "text": "",
+        "photos": [
+          "/uploads/azure-certificate.webp"
+        ],
+        "link": "https://learn.microsoft.com/api/credentials/share/en-us/likhithmedarametla-9203/8469A8E407580C74",
+        "linkLabel": "Verify on Microsoft"
+      },
+      {
+        "title": "Rust and Web App Frameworks",
+        "subtitle": "Value-added course VAC2353, VIT Vellore",
+        "text": "",
+        "photos": [],
+        "link": "",
+        "linkLabel": ""
+      }
+    ],
+    "tags": [],
+    "buttons": [],
+    "captions": [
+      "Azure, certified"
+    ]
+  },
+  "skills": {
+    "title": "Technical\ntoolkit",
+    "skills": [
+      "Python",
+      "Rust",
+      "TensorFlow",
+      "Node.js",
+      "React.js",
+      "OpenCV",
+      "Cybersecurity",
+      "PostgreSQL",
+      "LSTM/RNN",
+      "Redis",
+      "Docker",
+      "AWS",
+      "Azure",
+      "JavaScript",
+      "Java",
+      "C++",
+      "FastAPI",
+      "Scikit-learn"
+    ]
+  },
+  "contact": {
+    "title": "Let's\ntalk",
+    "text": "Always open to research collaborations, internship opportunities, or just a technical chat about AI and cybersecurity. Available for 2026/27 opportunities.",
+    "email": "likhithmedarametla@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/likhithmedarametla/",
+    "github": "https://github.com/likhithm123"
+  }
+}
