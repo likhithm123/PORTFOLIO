@@ -33,51 +33,28 @@
   "council": {
     "title": "Student\nCouncil",
     "role": "Member Secretary, September 2026 to present",
-    "paragraphs": [],
     "items": [
       {
         "title": "Yantra",
-        "subtitle": "Organized the tech event and built its website",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Organized the tech event and built its website"
       },
       {
         "title": "Central Hack",
-        "subtitle": "VIT's most prestigious hackathon",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "VIT's most prestigious hackathon"
       },
       {
         "title": "Pongal",
-        "subtitle": "Managed the games and culturals",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Managed the games and culturals"
       },
       {
         "title": "Farewell",
-        "subtitle": "Organized the send-off for our seniors",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Organized the send-off for our seniors"
       },
       {
         "title": "Primavera",
-        "subtitle": "Organized the culturals that welcome the freshers",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Organized the culturals that welcome the freshers"
       }
     ],
-    "tags": [],
-    "buttons": [],
     "captions": [
       "Pongal on campus",
       "Primavera, for the freshers"
@@ -90,7 +67,6 @@
       "Yantra is a week of hackathons, workshops and tech events at VIT Vellore. Participants make one account, register solo or as a team, submit each round, see their scores and download certificates.",
       "Organisers run everything from an admin panel: events, judging, bulk email and certificate checks."
     ],
-    "items": [],
     "tags": [
       "Go",
       "React",
@@ -114,42 +90,24 @@
   "ieee": {
     "title": "IEEE ITS",
     "role": "IEEE Information Theory Society, VIT Vellore. Member since 2025, Core Member since February 2026.",
-    "paragraphs": [],
     "items": [
       {
         "title": "Chapter website",
-        "subtitle": "Developed the society's site",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Developed the society's site"
       },
       {
         "title": "ic-ETITE'28",
-        "subtitle": "Built the website and portal for the international conference",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Built the website and portal for the international conference"
       },
       {
         "title": "Alumni talk and mental health stall",
-        "subtitle": "Conducted the talk and organized the stall",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Conducted the talk and organized the stall"
       },
       {
         "title": "Social media",
-        "subtitle": "Maintained the chapter's accounts",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Maintained the chapter's accounts"
       }
     ],
-    "tags": [],
     "buttons": [
       {
         "label": "Visit IEEE ITS",
@@ -166,28 +124,18 @@
   },
   "bridge": {
     "title": "The bridge",
-    "role": "",
-    "paragraphs": [],
     "items": [
       {
         "title": "Placement Coordinator",
         "subtitle": "July 2026 to present",
-        "text": "I manage placements for the 2027 and 2028 batches, working as the bridge between students and company HR teams.",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "text": "I manage placements for the 2027 and 2028 batches, working as the bridge between students and company HR teams."
       },
       {
         "title": "Program Representative",
         "subtitle": "July to September 2026",
-        "text": "I spoke up for the 2024 cybersecurity batch, highlighting the issues its students were facing.",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "text": "I spoke up for the 2024 cybersecurity batch, highlighting the issues its students were facing."
       }
     ],
-    "tags": [],
-    "buttons": [],
     "captions": [
       "Students on one side, HR on the other"
     ]
@@ -199,7 +147,6 @@
       "Architected scalable backend infrastructure for Murgdur, a high-traffic luxury fashion e-commerce platform, designing RESTful APIs for catalog, inventory, and order processing.",
       "Optimized database queries and indexing for a **40%+ reduction in response times**, and built responsive React.js components with real-time inventory and payment gateway integration."
     ],
-    "items": [],
     "tags": [
       "Node.js",
       "Express.js",
@@ -209,7 +156,6 @@
       "Docker",
       "AWS"
     ],
-    "buttons": [],
     "captions": [
       "Murgdur sells luxury fashion"
     ]
@@ -221,7 +167,6 @@
       "A novel LSTM and ARIMA ensemble that forecasts commodity prices 7 to 30 days ahead, with a **15 to 20% RMSE improvement** over baselines.",
       "It combines blockchain-verified market data with weather and crop statistics, and explains itself through a SHAP dashboard with early warnings for agricultural agencies."
     ],
-    "items": [],
     "tags": [
       "Python",
       "TensorFlow",
@@ -229,7 +174,6 @@
       "React.js",
       "SHAP"
     ],
-    "buttons": [],
     "captions": [
       "The commodity",
       "Two models, woven into one forecast"
@@ -242,7 +186,6 @@
       "Investigated transfer learning for signature forgery detection under limited data constraints. Fine-tuned MobileNetV2 to produce 1280-D embeddings with cosine similarity classification at a 0.8 threshold.",
       "Built the full pipeline from preprocessing to verification, and benchmarked CPU against GPU in Google Colab."
     ],
-    "items": [],
     "tags": [
       "MobileNetV2",
       "OpenCV",
@@ -262,17 +205,15 @@
   },
   "energy": {
     "title": "Hybrid\nenergy\nharvesting",
-    "role": "Patent application no. 202641029740",
+    "role": "Patent application no. 20264102974",
     "paragraphs": [
       "A hybrid mechanical and acoustic energy harvesting system with predictive energy management. It is RNN-driven and harvests energy from mechanical (PZT-5 piezoelectric) and acoustic sources, with ML-based intelligent routing between them."
     ],
-    "items": [],
     "tags": [
       "RNN",
       "IoT",
       "Signal Processing"
     ],
-    "buttons": [],
     "captions": [
       "Sand on a vibrating plate",
       "Raise the pitch",
@@ -281,11 +222,9 @@
   },
   "rust": {
     "title": "Memory-safe\nconcurrent\nsystems",
-    "role": "",
     "paragraphs": [
       "A production-grade bookstore with an async runtime in Rust, demonstrating compile-time memory safety and concurrent request handling via ownership and the borrow checker."
     ],
-    "items": [],
     "tags": [
       "Rust",
       "Diesel ORM",
@@ -304,8 +243,6 @@
   },
   "github": {
     "title": "More on GitHub",
-    "role": "",
-    "paragraphs": [],
     "items": [
       {
         "title": "OSentinel",
@@ -338,7 +275,6 @@
         "link": "https://github.com/likhithm123/SIMULATED-ANNEALING"
       }
     ],
-    "tags": [],
     "buttons": [
       {
         "label": "All repositories",
@@ -351,13 +287,10 @@
   },
   "certified": {
     "title": "Certified\nand trained",
-    "role": "",
-    "paragraphs": [],
     "items": [
       {
         "title": "Microsoft Certified: Azure Administrator Associate",
         "subtitle": "Earned August 21, 2026. Valid to August 22, 2027.",
-        "text": "",
         "photos": [
           "/uploads/azure-certificate.webp"
         ],
@@ -366,15 +299,9 @@
       },
       {
         "title": "Rust and Web App Frameworks",
-        "subtitle": "Value-added course VAC2353, VIT Vellore",
-        "text": "",
-        "photos": [],
-        "link": "",
-        "linkLabel": ""
+        "subtitle": "Value-added course VAC2353, VIT Vellore"
       }
     ],
-    "tags": [],
-    "buttons": [],
     "captions": [
       "Azure, certified"
     ]
