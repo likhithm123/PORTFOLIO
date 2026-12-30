@@ -36,7 +36,7 @@
     "items": [
       {
         "title": "Yantra",
-        "subtitle": "Organized the tech event and built its website"
+        "subtitle": "Organized the tech fest and built its website"
       },
       {
         "title": "Central Hack",
@@ -62,9 +62,9 @@
   },
   "yantra": {
     "title": "Yantra",
-    "role": "Tech event. I helped organize it, and built and manage its website.",
+    "role": "Tech fest. I helped organize it, and built and manage its website.",
     "paragraphs": [
-      "Yantra is a week of hackathons, workshops and tech events at VIT Vellore. Participants make one account, register solo or as a team, submit each round, see their scores and download certificates.",
+      "Yantra is a tech fest: a week of hackathons, workshops and tech events at VIT Vellore. Participants make one account, register solo or as a team, submit each round, see their scores and download certificates.",
       "Organisers run everything from an admin panel: events, judging, bulk email and certificate checks."
     ],
     "tags": [
