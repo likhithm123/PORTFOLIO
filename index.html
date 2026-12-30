@@ -214,7 +214,18 @@
           <li><b>Alumni talk and mental health stall</b><span>Conducted the talk and organized the stall</span></li>
           <li><b>Social media</b><span>Maintained the chapter's accounts</span></li>
         </ul>
-        <div class="btns"><a class="btn" href="https://ieee-its-vit.vercel.app/" target="_blank" rel="noopener">Visit IEEE ITS</a><a class="btn alt" href="https://github.com/likhithm123/website" target="_blank" rel="noopener">Conference code</a></div>
+        <div class="btns"><a class="btn" href="https://ieee-its-vit.vercel.app/" target="_blank" rel="noopener">Visit IEEE ITS</a></div>
+      </div></div>
+    </section>
+
+    <section data-key="icetite" data-nav="campus" data-edge="14" data-shapes="etite,globe" data-caps="10 and 11 February 2028|Researchers, from everywhere" style="--bg:#00c4cf;--ink:#04222b;--acc:#ff2f5b">
+      <div class="inner"><div class="copy">
+        <h2>ic-ETITE'28</h2>
+        <p class="role">Third International Conference, VIT Vellore. 10 and 11 February 2028.</p>
+        <p>I built the website and portal for this international conference on emerging trends in information technology and engineering.</p>
+        <p>It handles registrations, invoices, visa letters and certificates. <strong>One account works across three sites:</strong> the conference, its BOLT hackathon and the TechNext expo.</p>
+        <ul class="tags"><li>TypeScript</li><li>Cloudflare D1</li><li>Redis</li></ul>
+        <div class="btns"><a class="btn" href="https://github.com/likhithm123/website" target="_blank" rel="noopener">See the code</a></div>
       </div></div>
     </section>
 
@@ -281,12 +292,10 @@
       <div class="inner"><div class="copy">
         <h2>More on GitHub</h2>
         <ul class="roles repos">
-          <li><a href="https://github.com/likhithm123/OS-SENTINAL-" target="_blank" rel="noopener"><b>OSentinel</b><span>Host intrusion detection with a two-stage ML pipeline and a live security dashboard</span></a></li>
           <li><a href="https://github.com/likhithm123/CN-PROJECT" target="_blank" rel="noopener"><b>Hybrid network intrusion detection</b><span>2026. Seven signature rules and two ML models score live traffic, then throttle attacks</span></a></li>
           <li><a href="https://github.com/likhithm123/cisco-ai" target="_blank" rel="noopener"><b>NetPilot AI</b><span>Describe a network in plain English, get a simulated topology that heals itself</span></a></li>
           <li><a href="https://github.com/likhithm123/FINDIT" target="_blank" rel="noopener"><b>Findit</b><span>Search images and text by meaning, with a vector database</span></a></li>
           <li><a href="https://github.com/likhithm123/VIT-SHUTTLE-TRACK" target="_blank" rel="noopener"><b>VIT shuttle tracker</b><span>Campus shuttle tracking on a live map, with Supabase</span></a></li>
-          <li><a href="https://github.com/likhithm123/SIMULATED-ANNEALING" target="_blank" rel="noopener"><b>Adaptive simulated annealing</b><span>A real-time lab for the travelling salesperson problem</span></a></li>
         </ul>
         <div class="btns"><a class="btn" href="https://github.com/likhithm123?tab=repositories" target="_blank" rel="noopener">All repositories</a></div>
       </div></div>
@@ -514,6 +523,14 @@
           for (;;) { let k = R() * w, b; for (b of B) if ((k -= b[3] ** 2) < 0) break; const a = R() * TAU, z = R() * 2 - 1, q = Math.sqrt(1 - z * z), p = [b[0] + Math.cos(a) * q * b[3], Math.max(-.16, b[1] + Math.sin(a) * q * b[3]), b[2] + z * b[3], 0];
             if (B.every(c => c === b || Math.hypot(p[0] - c[0], p[1] - c[1], p[2] - c[2]) > c[3] * .985)) return p; } };
       },
+      etite: () => fromText(["ic-ETITE", "'28"], DISP, { fit: 1, stretch: 1.25, depth: .3 }),
+      globe: () => () => {
+        const u = R();
+        if (u > .86) { const a = R() * TAU, k = 1.08 + gauss() * .012, t = R() < .5 ? .5 : -.62; return [Math.cos(a) * k, Math.sin(a) * k * Math.sin(t), Math.sin(a) * k * Math.cos(t), R() < .5 ? 1 : 0]; }
+        let th = R() * TAU, y = R() * 2 - 1;
+        if (u < .42) th = (R() * 12 | 0) / 12 * TAU; else if (u < .74) y = Math.sin(((R() * 7 | 0) - 3) / 3 * 1.15);
+        const q = Math.sqrt(1 - y * y), k = .86 + gauss() * .006; return [Math.cos(th) * q * k, y * k, Math.sin(th) * q * k, 0];
+      },
       yantra: () => fromText(['YANTRA'], DISP, { fit: 1, stretch: 2, depth: .3 }),
       fest: () => () => { const b = (R() * 7 | 0) / 7, a = R() * TAU, z = R() * 2 - 1, q = Math.sqrt(1 - z * z), k = .75 + .25 * Math.sqrt(R()), snap = Math.round(a / TAU * 22) / 22 * TAU + gauss() * .03; return [Math.cos(snap) * q * k, Math.sin(snap) * q * k, z * k, b]; },
       branch: () => {
@@ -550,7 +567,7 @@
       }
     };
     // id picks the live motion in the shader; s = size, dx/dy = nudge
-    const spec = { name: [10, 1], photo: [13, .98, .9], flower: [16, 1], pot: [17, .95], bridge: [18, 1], fest: [14, .95], yantra: [0, .98], branch: [15, .92], cgpa: [0, .92], lock: [1, .8], dress: [2, .84], wheat: [3, .92], braid: [4, .95], sign: [0, 1, .8], forged: [0, 1, .8], grid: [5, .85], plate1: [6, .86], plate2: [6, .86], plate3: [6, .86], gears: [7, 1.05], tornado: [8, .95], net: [11, .92], cloud: [12, .95], hole: [9, .95] };
+    const spec = { name: [10, 1], photo: [13, .98, .9], flower: [16, 1], pot: [17, .95], bridge: [18, 1], fest: [14, .95], yantra: [0, .98], etite: [0, .98], globe: [11, .92], branch: [15, .92], cgpa: [0, .92], lock: [1, .8], dress: [2, .84], wheat: [3, .92], braid: [4, .95], sign: [0, 1, .8], forged: [0, 1, .8], grid: [5, .85], plate1: [6, .86], plate2: [6, .86], plate3: [6, .86], gears: [7, 1.05], tornado: [8, .95], net: [11, .92], cloud: [12, .95], hole: [9, .95] };
 
     /* ---------- GPU ---------- */
     const cv = $('#gl'), gl = cv.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'high-performance' });
@@ -573,6 +590,7 @@
         else if(uMode==11){ u=abs(x-.7)*uAr; e+=env*.075*sin(u*22.-uT*4.)*exp(-u*1.1); }                     // broadcast ripples
         else if(uMode==12){ u=fract(X*1.6)*2.-1.; e-=env*.17*(1.-u*u); }                                    // arches
         else if(uMode==13){ u=fract(X*12.)*2.-1.; e+=env*(.05*sqrt(max(0.,1.-u*u*1.5))+.03*sin(X*1.7+uT)); } // stamp edge
+        else if(uMode==14){ e+=env*.085*tanh(3.5*sin(X*10.+uT*.8)); }                                      // sliding battlements
         else e-=env*(.26*sqrt(max(0.,1.-pow((x-.68)*2.6,2.)))+.012*sin(X*9.+uT*2.));                        // the hole rises
         return y>e; }`;
     const V_SIM = `#version 300 es

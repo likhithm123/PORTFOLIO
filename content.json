@@ -112,14 +112,33 @@
       {
         "label": "Visit IEEE ITS",
         "url": "https://ieee-its-vit.vercel.app/"
-      },
-      {
-        "label": "Conference code",
-        "url": "https://github.com/likhithm123/website"
       }
     ],
     "captions": [
       "An international conference, one website"
+    ]
+  },
+  "icetite": {
+    "title": "ic-ETITE'28",
+    "role": "Third International Conference, VIT Vellore. 10 and 11 February 2028.",
+    "paragraphs": [
+      "I built the website and portal for this international conference on emerging trends in information technology and engineering.",
+      "It handles registrations, invoices, visa letters and certificates. **One account works across three sites:** the conference, its BOLT hackathon and the TechNext expo."
+    ],
+    "tags": [
+      "TypeScript",
+      "Cloudflare D1",
+      "Redis"
+    ],
+    "buttons": [
+      {
+        "label": "See the code",
+        "url": "https://github.com/likhithm123/website"
+      }
+    ],
+    "captions": [
+      "10 and 11 February 2028",
+      "Researchers, from everywhere"
     ]
   },
   "bridge": {
@@ -245,11 +264,6 @@
     "title": "More on GitHub",
     "items": [
       {
-        "title": "OSentinel",
-        "subtitle": "Host intrusion detection with a two-stage ML pipeline and a live security dashboard",
-        "link": "https://github.com/likhithm123/OS-SENTINAL-"
-      },
-      {
         "title": "Hybrid network intrusion detection",
         "subtitle": "2026. Seven signature rules and two ML models score live traffic, then throttle attacks",
         "link": "https://github.com/likhithm123/CN-PROJECT"
@@ -268,11 +282,6 @@
         "title": "VIT shuttle tracker",
         "subtitle": "Campus shuttle tracking on a live map, with Supabase",
         "link": "https://github.com/likhithm123/VIT-SHUTTLE-TRACK"
-      },
-      {
-        "title": "Adaptive simulated annealing",
-        "subtitle": "A real-time lab for the travelling salesperson problem",
-        "link": "https://github.com/likhithm123/SIMULATED-ANNEALING"
       }
     ],
     "buttons": [

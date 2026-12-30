@@ -301,6 +301,78 @@ content:
             type: "string"
             list: true
             description: "Small text beside the animation. Keep exactly 1, one per shape, in order."
+      - name: "icetite"
+        label: "ic-ETITE'28"
+        type: "object"
+        fields:
+          - name: "title"
+            label: "Heading"
+            type: "text"
+            required: true
+            description: "A new line here is a new line on the page. Keep each line short."
+          - name: "role"
+            label: "Role and dates"
+            type: "string"
+          - name: "paragraphs"
+            label: "Paragraphs"
+            type: "text"
+            list: true
+            description: "Put **two stars** around words to make them bold."
+          - name: "items"
+            label: "Highlights and photos"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: "title"
+                label: "Title"
+                type: "string"
+                required: true
+              - name: "subtitle"
+                label: "Short line under the title"
+                type: "string"
+              - name: "text"
+                label: "Longer text"
+                type: "text"
+              - name: "photos"
+                label: "Photos"
+                type: "image"
+                options:
+                  media: "images"
+                  multiple: true
+              - name: "link"
+                label: "Link"
+                type: "string"
+              - name: "linkLabel"
+                label: "Text on the link button"
+                type: "string"
+          - name: "tags"
+            label: "Tags"
+            type: "string"
+            list: true
+          - name: "buttons"
+            label: "Buttons"
+            type: "object"
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{label}"
+            fields:
+              - name: "label"
+                label: "Text"
+                type: "string"
+                required: true
+              - name: "url"
+                label: "Link"
+                type: "string"
+                required: true
+          - name: "captions"
+            label: "Animation captions"
+            type: "string"
+            list: true
+            description: "Small text beside the animation. Keep exactly 2, one per shape, in order."
       - name: "bridge"
         label: "Placements and representative"
         type: "object"
