@@ -132,6 +132,10 @@
     ],
     "buttons": [
       {
+        "label": "Visit site",
+        "url": "https://icetite.vit.ac.in/"
+      },
+      {
         "label": "See the code",
         "url": "https://github.com/likhithm123/website"
       }
